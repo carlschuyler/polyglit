@@ -1,0 +1,45 @@
+# Set this to load data from the local fixtures instead of from S3.
+#export REACT_APP_USE_FIXTURES_FLAG=true
+
+# Show Group By dropdown
+#export REACT_APP_GROUP_BY_FLAG=true
+
+# Show right-hand sort navigator when Group By is none
+#export REACT_APP_SORT_NAV_FLAG=true
+
+# Override which trove the root route (/) loads.
+# Valid values: little-prince, hobbit, alice-in-wonderland, books
+# You may also provide a comma-delimited list to show trove tabs on /
+#export REACT_APP_TROVE_IDS=hobbit
+#export REACT_APP_TROVE_IDS=little-prince,hobbit,books
+
+# Show trove selector tabs in the header (requires REACT_APP_TROVE_DATA to list multiple troves)
+#export REACT_APP_MULTI_TROVES_FLAG=true
+
+# Manual cache-buster for S3 images; bump when you publish new images. Trove JSON is always busted automatically.
+#export REACT_APP_IMAGE_CACHE_BUSTER=2026-06-15
+
+# Trove data JSON array. Each entry: {"troveId":"","shortName":"","h1":"","h2":"","h3":""}
+#export REACT_APP_TROVE_DATA='
+# [
+#     {
+#         "troveId": "little-prince",
+#         "shortName": "The Little Prince",
+#         "h1": "Le Petit Prince",
+#         "h2": "or, *The Little Prince*, by Antoine de St.- Exupéry",
+#         "h3": "... in Lots of Languages"
+#     },
+#     {
+#         "troveId": "hobbit",
+#         "shortName": "The Hobbit",
+#         "h1": "The Hobbit",
+#         "h2": "or, *There and Back Again*, by J.R.R. Tolkien",
+#         "h3": "... in Lots of Languages"
+#     },
+#     {
+#         "troveId": "books",
+#         "shortName": "Books",
+#         "h1": "A sundry collection of books in many languages,",
+#         "h2": "or translated from one"
+#     }
+# ]'
